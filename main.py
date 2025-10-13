@@ -26,7 +26,7 @@ def replace_in_file(file_path, replace_dict):
 
 
 def check_and_add_config(config_file):
-    config_file += "\config.blk"
+    config_file += "\\config.blk"
     # Строка для поиска
     target_string = "\n\ndebug{\n  testLocalization:b=yes\n}"
     # Переменная для хранения флага найденной строки
